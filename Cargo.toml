@@ -57,7 +57,7 @@ pyo3 = { version = "0.29", optional = true, features = ["extension-module"] }
 rand = "0.9"
 rand_distr = "0.5.1"
 criterion = "0.8"
-approx = "0.5"
+approx = "0.7"
 # existing Go-port implementation for comparison
 sketches-ddsketch = "0.4"
 # lock-free concurrent DDSketch, for comparison
